@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PCB Layout 工程师面试题库 - 65道高频题含详细答案，覆盖布线、阻抗、高速信号、EMI、DFM、BGA等">
+  <meta name="keywords" content="PCB Layout,面试题,PCB设计,阻抗匹配,高速信号,差分走线,DFM">
+  <title>PCB Layout 面试题库 | 65道高频题含答案</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#">
+        <span class="logo-icon">PCB</span>
+        <span>Layout 面试题库</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button">分类</button>
+      <div class="search-box">
+        <input type="search" id="search" placeholder="搜索题目、关键词（如：阻抗、DDR、过孔）..." autocomplete="off">
+      </div>
+      <div class="header-stats">
+        <span id="total-count">65 道题</span>
+        <span id="category-count">16 个分类</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">题目分类</div>
+      <nav id="nav-list"></nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero">
+        <h1>PCB Layout 工程师面试通关题库</h1>
+        <p>
+          综合凡亿课堂、牛客网、电子发烧友、Cadence、EmbeddedInterviewLab 等资源整理，
+          共 <strong>65 道</strong> Layout 岗位高频面试题，每题附<strong>详细参考答案</strong>与<strong>面试要点</strong>。
+          覆盖基础概念、布线规则、高速信号、阻抗匹配、过孔、差分、散热、EMI/EMC、DFM、BGA、电源完整性、安规、EDA 工具与综合实战。
+        </p>
+        <div class="hero-tags">
+          <span class="tag">3W 原则</span>
+          <span class="tag">阻抗控制</span>
+          <span class="tag">DDR/USB 布线</span>
+          <span class="tag">差分等长</span>
+          <span class="tag">EMI/ESD</span>
+          <span class="tag">BGA 扇出</span>
+          <span class="tag">DFM</span>
+          <span class="tag">Gerber 输出</span>
+        </div>
+      </section>
+
+      <div id="content"></div>
+
+      <div id="no-results" class="no-results hidden">
+        <p>未找到匹配题目，请尝试其他关键词。</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>PCB Layout Interview Guide · 开源学习资源 · GitHub Pages 部署</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
